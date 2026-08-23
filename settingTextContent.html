@@ -1,0 +1,36 @@
+<html lang="en">
+  <head>
+    <title>My Document</title>
+  </head>
+  <body>
+    <div class="container">
+      <textarea class="story"></textarea>
+      <button id="set-text" type="button">Set text content</button>
+      <button id="clear-text" type="button">Clear text content</button>
+    </div>
+  </body>
+  <style>
+    .container {
+      display: flex;
+      gap: 0.5rem;
+      flex-direction: column;
+    }
+
+    button {
+      width: 200px;
+    }
+  </style>
+  <script>
+    const story = document.querySelector(".story");
+
+    const setText = document.querySelector("#set-text");
+    setText.addEventListener("click", ()=> {
+        story.textContent = "it was a fark night...0";
+    });
+
+    const clearText = document.querySelector("#clear-text");
+    clearText.addEventListener("click", ()=> {
+        story.textContent = "";
+    });
+  </script>
+</html>
